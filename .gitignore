@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated datasets and media
+dataset/
+features/*.npy
+
+# Generated outputs and local artifacts
+models/
+reports/
+results/
+tracking/
+
+# Notebooks
+.ipynb_checkpoints/
